@@ -1,7 +1,6 @@
-Welcome to the Kingmailer WordPress-SMTP wiki!
+Welcome to the KingSMTP WordPress-SMTP wiki!
 
 ## Links
 
-* [Kingmailer Homepage](https://kingmailer.co)
+* [KingSMTP Homepage](https://kingsmtp.com)
 * [WordPress SMTP](https://wordpress.org/plugins/kingmailer-smtp/)
-* [Mailgun alternative](https://kingmailer.co/mailgun-alternative/)
