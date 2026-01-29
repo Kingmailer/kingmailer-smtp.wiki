@@ -1,0 +1,1 @@
+&copy; 2017 &mdash; 2026 [KingSMTP.com](https://kingsmtp.com)
